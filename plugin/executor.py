@@ -25,8 +25,8 @@ class BracketTree:
 
 class RainbowBracketsExecutor():
     def __init__(self, view: sublime.View, syntax: Optional[str], config):
-        self.err_key   = config['err_key']        # type: str
-        self.err_scope = config['err_scope']      # type: str
+        self.err_key   = config.get('err_key', '')    # type: str
+        self.err_scope = config.get('err_scope', '')  # type: str
         self.coloring  = config['coloring']       # type: bool
         self.keys      = config['keys']           # type: List[str]
         self.scopes    = config['scopes']         # type: List[str]
@@ -79,7 +79,7 @@ class RainbowBracketsExecutor():
                         scope=self.scopes[level],
                         flags=sublime.DRAW_NO_OUTLINE|sublime.PERSISTENT
                     )
-            if self.err_bracket_regions:
+            if self.err_bracket_regions and self.err_key:
                 self.view.add_regions(
                     self.err_key,
                     self.err_bracket_regions,
@@ -90,7 +90,8 @@ class RainbowBracketsExecutor():
             self.construct_bracket_trees()
 
     def clear_bracket_regions(self):
-        self.view.erase_regions(self.err_key)
+        if self.err_key:
+            self.view.erase_regions(self.err_key)
         for key in self.keys:
             self.view.erase_regions(key)
 
