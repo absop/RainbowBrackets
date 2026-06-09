@@ -23,8 +23,8 @@ def compile_config(
     is_default: bool,
     scope_color_map: Dict[str, str]
 ):
-    color_cycle = config.get('color.cycle', [])
-    color_error = config.get('color.error')
+    color_cycle = config.get('color.cycle') or config.get('rainbow_colors', [])
+    color_error = config.get('color.error') or config.get('mismatch_color')
     if color_cycle:
         scopes = config['scopes'] = []
         keys = config['keys'] = []
