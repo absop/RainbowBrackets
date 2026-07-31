@@ -1,0 +1,50 @@
+[
+    // Key bindings commented out by default to avoid conflicts with non-US keyboard layouts
+    // (e.g., German AltGr/ctrl+alt+ß). Uncomment to enable:
+    //
+    // {
+    //     "keys": ["ctrl+alt+9"],
+    //     "command": "rb_edit_brackets",
+    //     "args": { "operation": "transform", "to": "(" }
+    // },
+    // {
+    //     "keys": ["ctrl+alt+0"],
+    //     "command": "rb_edit_brackets",
+    //     "args": { "operation": "transform", "to": "(" }
+    // },
+    // {
+    //     "keys": ["ctrl+alt+["],
+    //     "command": "rb_edit_brackets",
+    //     "args": { "operation": "transform", "to": "[" }
+    // },
+    // {
+    //     "keys": ["ctrl+alt+]"],
+    //     "command": "rb_edit_brackets",
+    //     "args": { "operation": "transform", "to": "]" }
+    // },
+    // {
+    //     "keys": ["ctrl+alt+shift+["],
+    //     "command": "rb_edit_brackets",
+    //     "args": { "operation": "transform", "to": "{" }
+    // },
+    // {
+    //     "keys": ["ctrl+alt+shift+]"],
+    //     "command": "rb_edit_brackets",
+    //     "args": { "operation": "transform", "to": "}" }
+    // },
+    // {
+    //     "keys": ["ctrl+alt+r"],
+    //     "command": "rb_edit_brackets",
+    //     "args": { "operation": "remove" }
+    // },
+    // {
+    //     "keys": ["ctrl+alt+."],
+    //     "command": "rb_edit_brackets",
+    //     "args": { "operation": "remove", "select_content": true }
+    // },
+    // {
+    //     "keys": ["ctrl+alt+,"],
+    //     "command": "rb_edit_brackets",
+    //     "args": { "operation": "select" }
+    // }
+]
